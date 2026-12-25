@@ -40,7 +40,7 @@ Hi, I am Shafeeque 👋
 ### Featured project
 
 - **[Kennzeichen Finder](https://kennzeichen-finder.mshafeequemsn.workers.dev/)** — A PWA for finding German vehicle registration codes. [Listed on PWA Directory](https://pwa.directory/directory/kennzeichen-finder).
-- **[Munich Open World]([[https://kennzeichen-finder.mshafeequemsn.workers.dev/](https://munich-open-world.pages.dev/)](https://munich-open-world.pages.dev/))** — An Open World game.
+- **[Munich Open World](https://munich-open-world.pages.dev/)** — An Open World game.
 
 [twitter]: https://twitter.com/shafeequeonline
 [instagram]: https://instagram.com/shafeeque.online
